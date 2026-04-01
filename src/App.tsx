@@ -30,7 +30,7 @@ function App() {
       <section className="hero-section">
         <div className="hero-content">
           <h1 className="hero-title">Convert Words to Number</h1>
-          <p className="hero-subtitle">Transform written numbers into numerical values instantly</p>
+          <p className="hero-subtitle">Transform written numbers into numerical values</p>
         </div>
 
         <form onSubmit={handleConvert} className="converter-form">
